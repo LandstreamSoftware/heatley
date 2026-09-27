@@ -5,7 +5,7 @@ define('db_host','localhost');
 // Your MySQL database username.
 define('db_user','root');
 // Your MySQL database password.
-define('db_pass','Kwu8slb3!234');
+define('db_pass','k0Z8Cgn4bDD60gEKPqg0');
 // Your MySQL database name.
 define('db_name','xeroreports');
 // Your MySQL database charset.
